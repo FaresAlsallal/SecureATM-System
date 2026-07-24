@@ -66,7 +66,7 @@ A C++ console-based ATM Banking System that simulates real-world ATM operations 
 
 
 
-Account Number: Fares
+Account Number: F150
 
 PIN Code: 1234
 
