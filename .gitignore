@@ -1,0 +1,69 @@
+# Visual Studio cache
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+# Compiled files
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.pch
+
+# Visual Studio generated files
+*.vcxproj.user
+*.vcxproj.filters
+*.vcxproj*
+*.sdf
+*.opensdf
+*.ncb
+
+# CMake files (if used later)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.bak
+
+# Code analysis
+*.iobj
+*.ipdb
+*.tlog
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# OS generated files
+.DS_Store
+
+# Keep your database files
+!ClientFile.txt
+!TransactionsFile.txt
